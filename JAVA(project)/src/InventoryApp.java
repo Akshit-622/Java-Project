@@ -67,7 +67,7 @@ public class InventoryApp extends JFrame implements ActionListener {
         leftPanel.setPreferredSize(new Dimension(280, 0));
         leftPanel.setBackground(new Color(244, 247, 249));
         leftPanel.setBorder(BorderFactory.createCompoundBorder(
-            BorderFactory.createEmptyBorder(0, 10, 0, 0),// for padding or inner border 
+            BorderFactory.createEmptyBorder(0, 10, 0, 0),
             BorderFactory.createTitledBorder("Product Form")
         ));
 
